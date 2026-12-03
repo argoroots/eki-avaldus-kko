@@ -41,6 +41,11 @@ done: |
 
     Täname!
 
+error: |
+    **Süsteemis on tehniline tõrge!**
+
+    Palun proovi hiljem uuesti või võta ühendust allpool toodud kontaktidel.
+
 footer: |
     Küsimuste korral palume ühendust võtta:
 
